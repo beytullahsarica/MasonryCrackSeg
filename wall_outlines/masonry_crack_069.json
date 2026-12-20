@@ -1,0 +1,40 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Wall1",
+      "points": [
+        [
+          21.06123265741729,
+          7.554028815368191
+        ],
+        [
+          3398.6125933831377,
+          14.474386339380999
+        ],
+        [
+          3222.6187299893277,
+          1651.9643810032017
+        ],
+        [
+          723.8579193039432,
+          3000.0
+        ],
+        [
+          13.273745997865527,
+          3000.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "masonry_crack_069.jpg",
+  "imageData": null,
+  "imageHeight": 3000,
+  "imageWidth": 4000
+}
