@@ -1,0 +1,13 @@
+.DS_Store
+/.idea
+__pycache__/
+*.pyc
+.DS_Store
+datasets_raw/*
+!datasets_raw/.gitkeep
+datasets_prepared/*/*/
+results/
+weights/
+paper/
+*.pth
+*.npz
